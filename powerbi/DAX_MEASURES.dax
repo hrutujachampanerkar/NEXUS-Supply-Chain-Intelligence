@@ -1,0 +1,56 @@
+// ============================================================================
+// NEXUS Power BI DAX Measure Library
+// Import star-schema CSVs from data/processed/ & connect dim/fact keys.
+// ============================================================================
+
+Total Procurement Spend =
+SUM(fact_procurement[procurement_spend])
+
+Total Shipments =
+COUNTROWS(fact_shipments)
+
+On-Time Delivery % =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_shipments), fact_shipments[is_on_time] = 1),
+    COUNTROWS(fact_shipments),
+    0
+)
+
+Average Delay (Days) =
+AVERAGE(fact_shipments[delivery_delay_days])
+
+Supplier Count =
+DISTINCTCOUNT(dim_supplier[supplier_node_id])
+
+Watchlist Suppliers =
+CALCULATE(
+    COUNTROWS(supplier_performance),
+    supplier_performance[risk_tier] IN {"High risk", "Needs monitoring"}
+)
+
+Average Supplier Score =
+AVERAGE(supplier_performance[performance_score])
+
+Total Inventory Value =
+SUM(fact_inventory[estimated_inventory_value])
+
+Inventory Turnover =
+AVERAGE(fact_inventory[inventory_turnover_ratio])
+
+Stockout Risk Count =
+CALCULATE(
+    COUNTROWS(fact_inventory),
+    fact_inventory[stock_status] = "Critical Stockout Risk"
+)
+
+MoM Spend Growth % =
+VAR CurrentSpend = [Total Procurement Spend]
+VAR PrevSpend = CALCULATE([Total Procurement Spend], DATEADD(dim_date[date_key], -1, MONTH))
+RETURN
+    DIVIDE(CurrentSpend - PrevSpend, PrevSpend, BLANK())
+
+At-Risk Spend =
+CALCULATE(
+    SUM(fact_shipments[procurement_spend]),
+    fact_shipments[is_late_delivery] = 1
+)

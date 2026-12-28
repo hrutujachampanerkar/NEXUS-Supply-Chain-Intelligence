@@ -1,0 +1,700 @@
+supplier_node_id,supplier_node_name,order_year_month,orders,spend,on_time_pct,avg_delay_days
+SUP-001,Apparel – Africa Hub,2024-02,6,3129.59,33.33,1.5
+SUP-001,Apparel – Africa Hub,2024-03,3,3845.74,0.0,2.0
+SUP-001,Apparel – Africa Hub,2024-04,3,764.91,33.33,2.0
+SUP-001,Apparel – Africa Hub,2024-05,3,3324.98,0.0,1.0
+SUP-001,Apparel – Africa Hub,2024-06,3,4501.02,0.0,1.33
+SUP-001,Apparel – Africa Hub,2024-07,1,1846.37,0.0,4.0
+SUP-001,Apparel – Africa Hub,2024-08,2,1009.73,0.0,3.0
+SUP-001,Apparel – Africa Hub,2024-09,1,421.5,0.0,3.0
+SUP-001,Apparel – Africa Hub,2024-10,3,1456.04,0.0,2.67
+SUP-001,Apparel – Africa Hub,2024-12,2,892.23,0.0,2.0
+SUP-001,Apparel – Africa Hub,2025-02,3,2491.57,33.33,1.0
+SUP-001,Apparel – Africa Hub,2025-04,1,670.6,0.0,2.0
+SUP-001,Apparel – Africa Hub,2025-05,3,870.58,33.33,1.0
+SUP-001,Apparel – Africa Hub,2025-06,4,6949.47,25.0,2.0
+SUP-001,Apparel – Africa Hub,2025-07,1,97.53,100.0,0.0
+SUP-001,Apparel – Africa Hub,2025-08,5,3306.24,80.0,0.6
+SUP-001,Apparel – Africa Hub,2025-09,1,527.45,0.0,1.0
+SUP-001,Apparel – Africa Hub,2025-10,1,357.48,100.0,0.0
+SUP-001,Apparel – Africa Hub,2025-12,3,4711.38,0.0,2.67
+SUP-002,Apparel – Europe Hub,2024-01,3,1074.09,66.67,0.0
+SUP-002,Apparel – Europe Hub,2024-02,6,6177.75,50.0,1.0
+SUP-002,Apparel – Europe Hub,2024-03,9,5128.82,66.67,0.67
+SUP-002,Apparel – Europe Hub,2024-04,10,7866.15,40.0,1.1
+SUP-002,Apparel – Europe Hub,2024-05,11,12537.28,63.64,0.36
+SUP-002,Apparel – Europe Hub,2024-06,12,11430.75,33.33,2.0
+SUP-002,Apparel – Europe Hub,2024-07,5,3373.08,40.0,1.2
+SUP-002,Apparel – Europe Hub,2024-08,5,2981.28,20.0,2.2
+SUP-002,Apparel – Europe Hub,2024-09,3,3578.88,66.67,0.0
+SUP-002,Apparel – Europe Hub,2024-10,4,2598.23,50.0,1.5
+SUP-002,Apparel – Europe Hub,2024-11,5,3748.8,40.0,1.8
+SUP-002,Apparel – Europe Hub,2024-12,8,5115.71,75.0,0.12
+SUP-002,Apparel – Europe Hub,2025-01,7,5909.42,57.14,1.14
+SUP-002,Apparel – Europe Hub,2025-02,6,3800.82,66.67,0.83
+SUP-002,Apparel – Europe Hub,2025-03,9,7366.92,55.56,0.67
+SUP-002,Apparel – Europe Hub,2025-04,6,7325.25,50.0,0.33
+SUP-002,Apparel – Europe Hub,2025-05,4,4098.84,50.0,0.5
+SUP-002,Apparel – Europe Hub,2025-06,8,10946.08,37.5,1.0
+SUP-002,Apparel – Europe Hub,2025-07,6,7400.41,16.67,1.67
+SUP-002,Apparel – Europe Hub,2025-08,7,8842.23,42.86,0.86
+SUP-002,Apparel – Europe Hub,2025-09,9,5425.8,88.89,-0.33
+SUP-002,Apparel – Europe Hub,2025-10,5,2710.21,60.0,1.0
+SUP-002,Apparel – Europe Hub,2025-11,7,2613.95,57.14,0.71
+SUP-002,Apparel – Europe Hub,2025-12,8,4762.65,37.5,1.25
+SUP-003,Apparel – LATAM Hub,2024-01,10,5965.65,40.0,1.0
+SUP-003,Apparel – LATAM Hub,2024-02,7,5833.61,14.29,2.29
+SUP-003,Apparel – LATAM Hub,2024-03,2,2155.89,0.0,2.5
+SUP-003,Apparel – LATAM Hub,2024-04,4,3163.52,75.0,0.0
+SUP-003,Apparel – LATAM Hub,2024-05,9,8144.86,22.22,1.44
+SUP-003,Apparel – LATAM Hub,2024-06,5,3854.83,60.0,0.2
+SUP-003,Apparel – LATAM Hub,2024-07,8,9104.86,0.0,2.5
+SUP-003,Apparel – LATAM Hub,2024-08,5,2455.6,20.0,1.6
+SUP-003,Apparel – LATAM Hub,2024-09,3,3739.76,100.0,-0.33
+SUP-003,Apparel – LATAM Hub,2024-10,6,2694.44,16.67,1.83
+SUP-003,Apparel – LATAM Hub,2024-11,4,3622.09,0.0,2.5
+SUP-003,Apparel – LATAM Hub,2024-12,7,4733.25,57.14,1.0
+SUP-003,Apparel – LATAM Hub,2025-01,5,4715.26,20.0,2.2
+SUP-003,Apparel – LATAM Hub,2025-02,5,2984.11,60.0,0.6
+SUP-003,Apparel – LATAM Hub,2025-03,6,3807.62,16.67,1.67
+SUP-003,Apparel – LATAM Hub,2025-04,3,1694.38,33.33,1.0
+SUP-003,Apparel – LATAM Hub,2025-05,6,5404.27,16.67,1.83
+SUP-003,Apparel – LATAM Hub,2025-06,8,6093.63,25.0,1.38
+SUP-003,Apparel – LATAM Hub,2025-07,8,6049.05,50.0,0.88
+SUP-003,Apparel – LATAM Hub,2025-08,7,5355.36,42.86,1.29
+SUP-003,Apparel – LATAM Hub,2025-09,5,4917.76,20.0,1.8
+SUP-003,Apparel – LATAM Hub,2025-10,2,2418.96,0.0,2.5
+SUP-003,Apparel – LATAM Hub,2025-11,3,1742.63,66.67,0.33
+SUP-003,Apparel – LATAM Hub,2025-12,7,4747.87,28.57,1.57
+SUP-004,Apparel – Pacific Asia Hub,2024-01,5,4651.6,20.0,0.8
+SUP-004,Apparel – Pacific Asia Hub,2024-02,6,5266.77,33.33,1.33
+SUP-004,Apparel – Pacific Asia Hub,2024-03,7,4092.12,42.86,0.86
+SUP-004,Apparel – Pacific Asia Hub,2024-04,3,812.57,33.33,0.33
+SUP-004,Apparel – Pacific Asia Hub,2024-05,5,2693.51,20.0,0.8
+SUP-004,Apparel – Pacific Asia Hub,2024-06,6,4859.03,83.33,0.17
+SUP-004,Apparel – Pacific Asia Hub,2024-07,10,10228.04,30.0,1.6
+SUP-004,Apparel – Pacific Asia Hub,2024-08,8,9984.54,62.5,0.38
+SUP-004,Apparel – Pacific Asia Hub,2024-09,4,4253.32,50.0,1.75
+SUP-004,Apparel – Pacific Asia Hub,2024-10,6,3204.4,33.33,1.17
+SUP-004,Apparel – Pacific Asia Hub,2024-11,6,2752.48,33.33,1.67
+SUP-004,Apparel – Pacific Asia Hub,2024-12,2,2278.49,50.0,0.5
+SUP-004,Apparel – Pacific Asia Hub,2025-01,3,1450.16,33.33,1.67
+SUP-004,Apparel – Pacific Asia Hub,2025-02,3,3196.13,66.67,0.0
+SUP-004,Apparel – Pacific Asia Hub,2025-03,3,4527.92,66.67,0.0
+SUP-004,Apparel – Pacific Asia Hub,2025-04,6,6363.65,66.67,0.33
+SUP-004,Apparel – Pacific Asia Hub,2025-05,5,3131.35,40.0,0.8
+SUP-004,Apparel – Pacific Asia Hub,2025-06,5,2961.18,20.0,2.0
+SUP-004,Apparel – Pacific Asia Hub,2025-07,9,7263.51,44.44,1.56
+SUP-004,Apparel – Pacific Asia Hub,2025-08,7,4289.42,57.14,0.71
+SUP-004,Apparel – Pacific Asia Hub,2025-09,10,8944.04,50.0,0.6
+SUP-004,Apparel – Pacific Asia Hub,2025-10,5,4454.2,20.0,2.0
+SUP-004,Apparel – Pacific Asia Hub,2025-11,6,5097.94,50.0,1.67
+SUP-004,Apparel – Pacific Asia Hub,2025-12,8,6357.74,25.0,1.75
+SUP-005,Apparel – USCA Hub,2024-01,2,2266.62,50.0,0.0
+SUP-005,Apparel – USCA Hub,2024-02,2,2213.76,0.0,1.0
+SUP-005,Apparel – USCA Hub,2024-03,3,831.85,66.67,0.0
+SUP-005,Apparel – USCA Hub,2024-04,5,4873.63,40.0,1.2
+SUP-005,Apparel – USCA Hub,2024-05,2,845.76,0.0,2.0
+SUP-005,Apparel – USCA Hub,2024-06,6,5405.55,50.0,0.33
+SUP-005,Apparel – USCA Hub,2024-07,5,4752.91,0.0,2.4
+SUP-005,Apparel – USCA Hub,2024-08,9,6330.38,55.56,0.67
+SUP-005,Apparel – USCA Hub,2024-09,3,2367.18,66.67,0.67
+SUP-005,Apparel – USCA Hub,2024-10,7,6259.41,57.14,0.29
+SUP-005,Apparel – USCA Hub,2024-11,5,3577.85,40.0,1.4
+SUP-005,Apparel – USCA Hub,2024-12,5,4281.12,40.0,0.6
+SUP-005,Apparel – USCA Hub,2025-01,6,5466.39,50.0,0.83
+SUP-005,Apparel – USCA Hub,2025-02,3,4105.45,33.33,1.33
+SUP-005,Apparel – USCA Hub,2025-03,3,4674.76,66.67,1.0
+SUP-005,Apparel – USCA Hub,2025-04,6,4384.8,66.67,0.0
+SUP-005,Apparel – USCA Hub,2025-05,4,3749.32,25.0,2.25
+SUP-005,Apparel – USCA Hub,2025-06,7,7019.0,57.14,0.57
+SUP-005,Apparel – USCA Hub,2025-07,3,2476.25,33.33,0.67
+SUP-005,Apparel – USCA Hub,2025-08,4,2527.58,0.0,3.25
+SUP-005,Apparel – USCA Hub,2025-09,5,3325.19,60.0,1.0
+SUP-005,Apparel – USCA Hub,2025-10,5,4931.67,80.0,-0.2
+SUP-005,Apparel – USCA Hub,2025-11,8,9824.52,37.5,1.12
+SUP-005,Apparel – USCA Hub,2025-12,7,9305.41,42.86,0.86
+SUP-006,Electronics – Africa Hub,2024-01,3,2659.47,66.67,1.33
+SUP-006,Electronics – Africa Hub,2024-03,2,1793.11,50.0,0.5
+SUP-006,Electronics – Africa Hub,2024-04,1,1052.5,0.0,4.0
+SUP-006,Electronics – Africa Hub,2024-05,1,2350.74,0.0,5.0
+SUP-006,Electronics – Africa Hub,2024-06,2,1650.93,50.0,0.5
+SUP-006,Electronics – Africa Hub,2024-07,4,5601.71,25.0,1.0
+SUP-006,Electronics – Africa Hub,2024-08,3,2319.88,33.33,0.67
+SUP-006,Electronics – Africa Hub,2024-09,1,2927.16,100.0,-1.0
+SUP-006,Electronics – Africa Hub,2024-10,4,4938.46,75.0,-0.25
+SUP-006,Electronics – Africa Hub,2024-11,1,776.47,0.0,3.0
+SUP-006,Electronics – Africa Hub,2024-12,4,4296.0,0.0,1.5
+SUP-006,Electronics – Africa Hub,2025-02,3,1570.59,33.33,1.0
+SUP-006,Electronics – Africa Hub,2025-03,4,2691.51,50.0,1.75
+SUP-006,Electronics – Africa Hub,2025-04,2,2291.86,50.0,1.0
+SUP-006,Electronics – Africa Hub,2025-06,1,413.85,0.0,3.0
+SUP-006,Electronics – Africa Hub,2025-07,2,2051.06,100.0,-0.5
+SUP-006,Electronics – Africa Hub,2025-09,1,1085.94,100.0,0.0
+SUP-006,Electronics – Africa Hub,2025-10,2,2172.11,0.0,1.0
+SUP-006,Electronics – Africa Hub,2025-11,2,2438.48,0.0,2.0
+SUP-006,Electronics – Africa Hub,2025-12,2,2945.04,50.0,0.0
+SUP-007,Electronics – Europe Hub,2024-01,9,8623.91,33.33,1.44
+SUP-007,Electronics – Europe Hub,2024-02,4,1672.59,75.0,0.75
+SUP-007,Electronics – Europe Hub,2024-03,10,8221.2,50.0,1.1
+SUP-007,Electronics – Europe Hub,2024-04,8,9615.2,62.5,0.38
+SUP-007,Electronics – Europe Hub,2024-05,10,8488.89,70.0,0.2
+SUP-007,Electronics – Europe Hub,2024-06,6,9057.6,33.33,1.33
+SUP-007,Electronics – Europe Hub,2024-07,5,7156.92,80.0,-0.4
+SUP-007,Electronics – Europe Hub,2024-08,9,7785.61,44.44,1.56
+SUP-007,Electronics – Europe Hub,2024-09,8,5281.98,50.0,1.25
+SUP-007,Electronics – Europe Hub,2024-10,11,16150.13,45.45,1.0
+SUP-007,Electronics – Europe Hub,2024-11,6,6707.49,66.67,0.0
+SUP-007,Electronics – Europe Hub,2024-12,6,6594.33,50.0,0.83
+SUP-007,Electronics – Europe Hub,2025-01,5,7120.71,40.0,1.0
+SUP-007,Electronics – Europe Hub,2025-02,8,15838.37,50.0,0.75
+SUP-007,Electronics – Europe Hub,2025-03,3,2155.48,33.33,2.33
+SUP-007,Electronics – Europe Hub,2025-04,7,11117.08,28.57,1.29
+SUP-007,Electronics – Europe Hub,2025-05,5,1850.2,80.0,-0.4
+SUP-007,Electronics – Europe Hub,2025-06,10,15627.15,80.0,0.3
+SUP-007,Electronics – Europe Hub,2025-07,8,8492.08,50.0,1.5
+SUP-007,Electronics – Europe Hub,2025-08,6,3196.03,50.0,0.67
+SUP-007,Electronics – Europe Hub,2025-09,7,2868.77,85.71,0.0
+SUP-007,Electronics – Europe Hub,2025-10,6,4993.24,50.0,1.0
+SUP-007,Electronics – Europe Hub,2025-11,10,7935.46,70.0,0.7
+SUP-007,Electronics – Europe Hub,2025-12,10,10824.11,30.0,1.3
+SUP-008,Electronics – LATAM Hub,2024-01,5,2622.04,60.0,0.8
+SUP-008,Electronics – LATAM Hub,2024-02,7,6713.7,28.57,1.29
+SUP-008,Electronics – LATAM Hub,2024-03,6,4131.95,66.67,1.17
+SUP-008,Electronics – LATAM Hub,2024-04,6,7795.14,66.67,0.83
+SUP-008,Electronics – LATAM Hub,2024-05,6,9689.47,50.0,0.33
+SUP-008,Electronics – LATAM Hub,2024-06,3,1223.52,33.33,0.67
+SUP-008,Electronics – LATAM Hub,2024-07,5,5429.56,40.0,0.8
+SUP-008,Electronics – LATAM Hub,2024-08,7,5062.58,28.57,1.14
+SUP-008,Electronics – LATAM Hub,2024-09,4,3965.75,25.0,2.25
+SUP-008,Electronics – LATAM Hub,2024-10,5,5635.77,20.0,1.0
+SUP-008,Electronics – LATAM Hub,2024-11,6,5553.34,33.33,1.67
+SUP-008,Electronics – LATAM Hub,2024-12,7,6316.35,42.86,1.0
+SUP-008,Electronics – LATAM Hub,2025-01,4,4565.82,0.0,1.5
+SUP-008,Electronics – LATAM Hub,2025-02,6,5349.8,50.0,0.67
+SUP-008,Electronics – LATAM Hub,2025-03,4,2882.58,75.0,0.0
+SUP-008,Electronics – LATAM Hub,2025-04,8,6993.31,37.5,1.62
+SUP-008,Electronics – LATAM Hub,2025-05,5,4063.2,40.0,1.8
+SUP-008,Electronics – LATAM Hub,2025-06,5,7264.41,60.0,0.8
+SUP-008,Electronics – LATAM Hub,2025-07,5,3998.78,20.0,1.4
+SUP-008,Electronics – LATAM Hub,2025-08,8,9708.12,37.5,0.75
+SUP-008,Electronics – LATAM Hub,2025-09,4,4473.08,25.0,0.5
+SUP-008,Electronics – LATAM Hub,2025-10,9,6153.95,55.56,0.67
+SUP-008,Electronics – LATAM Hub,2025-11,5,4248.28,60.0,0.6
+SUP-008,Electronics – LATAM Hub,2025-12,3,4168.32,33.33,0.67
+SUP-009,Electronics – Pacific Asia Hub,2024-01,9,11284.31,55.56,0.78
+SUP-009,Electronics – Pacific Asia Hub,2024-02,7,10938.48,85.71,-0.14
+SUP-009,Electronics – Pacific Asia Hub,2024-03,7,10017.16,28.57,1.86
+SUP-009,Electronics – Pacific Asia Hub,2024-04,8,12002.45,62.5,0.12
+SUP-009,Electronics – Pacific Asia Hub,2024-05,3,1590.03,66.67,0.0
+SUP-009,Electronics – Pacific Asia Hub,2024-06,5,5433.64,20.0,2.2
+SUP-009,Electronics – Pacific Asia Hub,2024-07,6,7864.31,50.0,0.67
+SUP-009,Electronics – Pacific Asia Hub,2024-08,8,9627.89,50.0,0.5
+SUP-009,Electronics – Pacific Asia Hub,2024-09,8,4230.95,37.5,1.12
+SUP-009,Electronics – Pacific Asia Hub,2024-10,5,4723.09,40.0,0.4
+SUP-009,Electronics – Pacific Asia Hub,2024-11,12,8494.83,16.67,1.58
+SUP-009,Electronics – Pacific Asia Hub,2024-12,8,7605.11,25.0,1.75
+SUP-009,Electronics – Pacific Asia Hub,2025-01,6,6001.04,66.67,0.33
+SUP-009,Electronics – Pacific Asia Hub,2025-02,4,5644.28,25.0,2.0
+SUP-009,Electronics – Pacific Asia Hub,2025-03,7,7265.93,71.43,0.43
+SUP-009,Electronics – Pacific Asia Hub,2025-04,8,5199.7,50.0,1.0
+SUP-009,Electronics – Pacific Asia Hub,2025-05,3,1628.07,100.0,-0.33
+SUP-009,Electronics – Pacific Asia Hub,2025-06,5,6040.41,40.0,2.0
+SUP-009,Electronics – Pacific Asia Hub,2025-07,5,4432.56,40.0,1.2
+SUP-009,Electronics – Pacific Asia Hub,2025-08,4,5796.0,75.0,0.0
+SUP-009,Electronics – Pacific Asia Hub,2025-09,4,3067.11,75.0,0.25
+SUP-009,Electronics – Pacific Asia Hub,2025-10,6,6585.69,50.0,1.0
+SUP-009,Electronics – Pacific Asia Hub,2025-11,5,3977.84,80.0,0.4
+SUP-009,Electronics – Pacific Asia Hub,2025-12,8,10179.31,62.5,0.38
+SUP-010,Electronics – USCA Hub,2024-01,2,1746.41,50.0,1.5
+SUP-010,Electronics – USCA Hub,2024-02,3,1152.76,66.67,0.0
+SUP-010,Electronics – USCA Hub,2024-03,2,1775.01,0.0,1.5
+SUP-010,Electronics – USCA Hub,2024-04,5,7095.09,80.0,0.0
+SUP-010,Electronics – USCA Hub,2024-05,2,1760.41,50.0,2.5
+SUP-010,Electronics – USCA Hub,2024-06,8,9370.57,50.0,0.75
+SUP-010,Electronics – USCA Hub,2024-07,4,5930.63,50.0,1.0
+SUP-010,Electronics – USCA Hub,2024-08,6,4281.76,33.33,1.83
+SUP-010,Electronics – USCA Hub,2024-09,3,2295.94,66.67,0.33
+SUP-010,Electronics – USCA Hub,2024-10,3,5290.48,66.67,1.67
+SUP-010,Electronics – USCA Hub,2024-11,8,7946.44,25.0,1.88
+SUP-010,Electronics – USCA Hub,2024-12,2,922.61,100.0,0.0
+SUP-010,Electronics – USCA Hub,2025-01,7,6722.77,28.57,1.71
+SUP-010,Electronics – USCA Hub,2025-02,2,4083.95,0.0,4.5
+SUP-010,Electronics – USCA Hub,2025-03,4,4049.43,25.0,1.0
+SUP-010,Electronics – USCA Hub,2025-04,1,477.14,100.0,0.0
+SUP-010,Electronics – USCA Hub,2025-05,5,6855.9,40.0,0.4
+SUP-010,Electronics – USCA Hub,2025-06,2,821.35,0.0,1.0
+SUP-010,Electronics – USCA Hub,2025-07,2,1817.62,0.0,2.0
+SUP-010,Electronics – USCA Hub,2025-08,5,6591.88,0.0,1.4
+SUP-010,Electronics – USCA Hub,2025-09,4,6250.69,25.0,1.0
+SUP-010,Electronics – USCA Hub,2025-10,6,7253.49,33.33,1.33
+SUP-010,Electronics – USCA Hub,2025-11,5,3033.32,60.0,0.6
+SUP-010,Electronics – USCA Hub,2025-12,4,2579.96,50.0,1.0
+SUP-011,Fan Shop – Africa Hub,2024-01,1,291.9,100.0,-1.0
+SUP-011,Fan Shop – Africa Hub,2024-02,2,4175.76,0.0,3.0
+SUP-011,Fan Shop – Africa Hub,2024-03,2,2689.89,50.0,1.0
+SUP-011,Fan Shop – Africa Hub,2024-04,4,1827.89,50.0,1.5
+SUP-011,Fan Shop – Africa Hub,2024-05,3,1298.06,33.33,1.67
+SUP-011,Fan Shop – Africa Hub,2024-07,2,2444.0,50.0,0.0
+SUP-011,Fan Shop – Africa Hub,2024-08,2,2750.46,0.0,5.0
+SUP-011,Fan Shop – Africa Hub,2024-09,1,1657.22,0.0,1.0
+SUP-011,Fan Shop – Africa Hub,2024-10,5,4831.5,40.0,0.8
+SUP-011,Fan Shop – Africa Hub,2024-11,2,881.95,0.0,2.0
+SUP-011,Fan Shop – Africa Hub,2024-12,2,2258.07,0.0,1.0
+SUP-011,Fan Shop – Africa Hub,2025-01,4,3350.7,75.0,-0.25
+SUP-011,Fan Shop – Africa Hub,2025-02,2,1731.39,0.0,2.5
+SUP-011,Fan Shop – Africa Hub,2025-03,1,155.66,0.0,2.0
+SUP-011,Fan Shop – Africa Hub,2025-04,3,976.74,66.67,0.33
+SUP-011,Fan Shop – Africa Hub,2025-05,3,1245.45,33.33,0.67
+SUP-011,Fan Shop – Africa Hub,2025-07,1,144.23,100.0,0.0
+SUP-011,Fan Shop – Africa Hub,2025-08,1,1229.22,100.0,0.0
+SUP-011,Fan Shop – Africa Hub,2025-09,3,2380.98,33.33,0.33
+SUP-011,Fan Shop – Africa Hub,2025-10,2,1475.65,50.0,0.5
+SUP-011,Fan Shop – Africa Hub,2025-11,1,1647.21,0.0,5.0
+SUP-011,Fan Shop – Africa Hub,2025-12,1,355.13,0.0,2.0
+SUP-012,Fan Shop – Europe Hub,2024-01,3,1873.41,66.67,0.67
+SUP-012,Fan Shop – Europe Hub,2024-02,3,1292.81,33.33,1.33
+SUP-012,Fan Shop – Europe Hub,2024-03,7,3565.92,71.43,0.0
+SUP-012,Fan Shop – Europe Hub,2024-04,7,2644.2,42.86,0.71
+SUP-012,Fan Shop – Europe Hub,2024-05,7,3542.74,57.14,0.71
+SUP-012,Fan Shop – Europe Hub,2024-06,9,7312.69,55.56,0.44
+SUP-012,Fan Shop – Europe Hub,2024-07,10,11599.27,80.0,-0.1
+SUP-012,Fan Shop – Europe Hub,2024-08,9,10803.71,44.44,1.33
+SUP-012,Fan Shop – Europe Hub,2024-09,7,3851.31,57.14,1.29
+SUP-012,Fan Shop – Europe Hub,2024-10,9,6945.32,55.56,1.0
+SUP-012,Fan Shop – Europe Hub,2024-11,10,7745.8,50.0,1.4
+SUP-012,Fan Shop – Europe Hub,2024-12,7,3214.98,14.29,2.57
+SUP-012,Fan Shop – Europe Hub,2025-01,6,4064.33,33.33,0.83
+SUP-012,Fan Shop – Europe Hub,2025-02,4,2160.6,50.0,0.0
+SUP-012,Fan Shop – Europe Hub,2025-03,5,4958.37,60.0,0.8
+SUP-012,Fan Shop – Europe Hub,2025-04,9,5792.08,33.33,1.22
+SUP-012,Fan Shop – Europe Hub,2025-05,4,1599.77,50.0,0.5
+SUP-012,Fan Shop – Europe Hub,2025-06,9,6472.75,66.67,0.33
+SUP-012,Fan Shop – Europe Hub,2025-07,6,2532.02,33.33,1.33
+SUP-012,Fan Shop – Europe Hub,2025-08,9,4422.98,44.44,1.78
+SUP-012,Fan Shop – Europe Hub,2025-09,7,6265.94,28.57,0.86
+SUP-012,Fan Shop – Europe Hub,2025-10,6,5064.52,33.33,1.67
+SUP-012,Fan Shop – Europe Hub,2025-11,6,6150.23,33.33,1.67
+SUP-012,Fan Shop – Europe Hub,2025-12,3,2028.78,66.67,1.0
+SUP-013,Fan Shop – LATAM Hub,2024-01,3,764.8,33.33,2.33
+SUP-013,Fan Shop – LATAM Hub,2024-02,5,4371.15,20.0,1.8
+SUP-013,Fan Shop – LATAM Hub,2024-03,4,4928.53,50.0,1.0
+SUP-013,Fan Shop – LATAM Hub,2024-04,3,2064.9,33.33,0.67
+SUP-013,Fan Shop – LATAM Hub,2024-05,4,3429.6,0.0,2.5
+SUP-013,Fan Shop – LATAM Hub,2024-06,4,1137.24,50.0,0.5
+SUP-013,Fan Shop – LATAM Hub,2024-07,4,3836.33,25.0,1.5
+SUP-013,Fan Shop – LATAM Hub,2024-08,3,1480.18,33.33,0.33
+SUP-013,Fan Shop – LATAM Hub,2024-09,6,4465.55,33.33,1.5
+SUP-013,Fan Shop – LATAM Hub,2024-10,6,4511.75,33.33,1.5
+SUP-013,Fan Shop – LATAM Hub,2024-11,7,7136.58,28.57,1.57
+SUP-013,Fan Shop – LATAM Hub,2024-12,2,1242.68,0.0,2.5
+SUP-013,Fan Shop – LATAM Hub,2025-01,5,3545.48,20.0,2.2
+SUP-013,Fan Shop – LATAM Hub,2025-02,4,2314.78,25.0,1.25
+SUP-013,Fan Shop – LATAM Hub,2025-03,6,4444.39,33.33,0.83
+SUP-013,Fan Shop – LATAM Hub,2025-04,6,3365.75,33.33,0.83
+SUP-013,Fan Shop – LATAM Hub,2025-05,4,4432.67,75.0,-0.25
+SUP-013,Fan Shop – LATAM Hub,2025-06,5,7179.72,60.0,1.2
+SUP-013,Fan Shop – LATAM Hub,2025-07,5,4688.88,40.0,0.4
+SUP-013,Fan Shop – LATAM Hub,2025-08,7,3420.05,28.57,1.43
+SUP-013,Fan Shop – LATAM Hub,2025-09,3,1102.98,33.33,1.0
+SUP-013,Fan Shop – LATAM Hub,2025-10,9,4188.68,33.33,1.33
+SUP-013,Fan Shop – LATAM Hub,2025-11,8,7126.03,0.0,2.0
+SUP-013,Fan Shop – LATAM Hub,2025-12,6,3640.86,33.33,1.17
+SUP-014,Fan Shop – Pacific Asia Hub,2024-01,8,8384.47,75.0,0.12
+SUP-014,Fan Shop – Pacific Asia Hub,2024-02,5,3116.02,60.0,0.8
+SUP-014,Fan Shop – Pacific Asia Hub,2024-03,8,4748.59,62.5,0.25
+SUP-014,Fan Shop – Pacific Asia Hub,2024-04,5,5269.37,60.0,0.0
+SUP-014,Fan Shop – Pacific Asia Hub,2024-05,4,2485.48,50.0,0.5
+SUP-014,Fan Shop – Pacific Asia Hub,2024-06,4,2420.71,25.0,2.5
+SUP-014,Fan Shop – Pacific Asia Hub,2024-07,3,2763.99,100.0,-0.33
+SUP-014,Fan Shop – Pacific Asia Hub,2024-08,9,4899.57,33.33,1.67
+SUP-014,Fan Shop – Pacific Asia Hub,2024-09,9,7373.25,66.67,0.44
+SUP-014,Fan Shop – Pacific Asia Hub,2024-10,9,4220.74,55.56,0.44
+SUP-014,Fan Shop – Pacific Asia Hub,2024-11,7,7230.89,0.0,2.71
+SUP-014,Fan Shop – Pacific Asia Hub,2024-12,5,3728.4,40.0,1.4
+SUP-014,Fan Shop – Pacific Asia Hub,2025-01,7,3079.17,71.43,0.14
+SUP-014,Fan Shop – Pacific Asia Hub,2025-02,6,6821.44,83.33,-0.5
+SUP-014,Fan Shop – Pacific Asia Hub,2025-03,13,12053.78,53.85,0.85
+SUP-014,Fan Shop – Pacific Asia Hub,2025-04,4,3492.68,50.0,1.5
+SUP-014,Fan Shop – Pacific Asia Hub,2025-05,6,4032.93,50.0,1.67
+SUP-014,Fan Shop – Pacific Asia Hub,2025-06,8,3937.77,37.5,1.12
+SUP-014,Fan Shop – Pacific Asia Hub,2025-07,9,8568.95,66.67,0.11
+SUP-014,Fan Shop – Pacific Asia Hub,2025-08,6,4882.07,83.33,0.33
+SUP-014,Fan Shop – Pacific Asia Hub,2025-09,6,4211.11,50.0,0.67
+SUP-014,Fan Shop – Pacific Asia Hub,2025-10,3,1791.16,100.0,-0.33
+SUP-014,Fan Shop – Pacific Asia Hub,2025-11,13,10196.9,53.85,0.92
+SUP-014,Fan Shop – Pacific Asia Hub,2025-12,9,7366.46,22.22,1.44
+SUP-015,Fan Shop – USCA Hub,2024-01,2,1232.68,50.0,2.0
+SUP-015,Fan Shop – USCA Hub,2024-02,4,4137.01,25.0,1.25
+SUP-015,Fan Shop – USCA Hub,2024-03,2,1154.23,50.0,0.5
+SUP-015,Fan Shop – USCA Hub,2024-04,2,2219.69,50.0,0.5
+SUP-015,Fan Shop – USCA Hub,2024-05,6,4773.32,50.0,1.67
+SUP-015,Fan Shop – USCA Hub,2024-06,2,940.36,50.0,1.0
+SUP-015,Fan Shop – USCA Hub,2024-07,1,1661.2,100.0,0.0
+SUP-015,Fan Shop – USCA Hub,2024-08,3,3849.68,0.0,1.67
+SUP-015,Fan Shop – USCA Hub,2024-09,4,1829.28,25.0,2.0
+SUP-015,Fan Shop – USCA Hub,2024-10,5,5130.49,60.0,0.6
+SUP-015,Fan Shop – USCA Hub,2024-11,6,4432.95,33.33,1.5
+SUP-015,Fan Shop – USCA Hub,2024-12,4,3621.14,25.0,0.75
+SUP-015,Fan Shop – USCA Hub,2025-01,3,1401.41,33.33,1.33
+SUP-015,Fan Shop – USCA Hub,2025-02,5,3139.27,40.0,1.0
+SUP-015,Fan Shop – USCA Hub,2025-03,6,5355.85,33.33,1.83
+SUP-015,Fan Shop – USCA Hub,2025-04,6,3968.97,33.33,1.5
+SUP-015,Fan Shop – USCA Hub,2025-05,5,5475.55,0.0,2.0
+SUP-015,Fan Shop – USCA Hub,2025-06,6,6350.06,33.33,1.17
+SUP-015,Fan Shop – USCA Hub,2025-07,4,3677.07,25.0,2.0
+SUP-015,Fan Shop – USCA Hub,2025-08,4,3901.46,50.0,0.75
+SUP-015,Fan Shop – USCA Hub,2025-09,5,2782.36,40.0,1.2
+SUP-015,Fan Shop – USCA Hub,2025-11,3,1778.01,33.33,1.33
+SUP-015,Fan Shop – USCA Hub,2025-12,1,246.06,100.0,-1.0
+SUP-016,Fitness – Africa Hub,2024-01,4,2552.14,25.0,0.5
+SUP-016,Fitness – Africa Hub,2024-02,3,2436.05,33.33,1.67
+SUP-016,Fitness – Africa Hub,2024-03,1,1154.55,0.0,3.0
+SUP-016,Fitness – Africa Hub,2024-04,3,1199.71,33.33,2.67
+SUP-016,Fitness – Africa Hub,2024-05,4,4400.97,50.0,0.5
+SUP-016,Fitness – Africa Hub,2024-06,1,577.91,0.0,2.0
+SUP-016,Fitness – Africa Hub,2024-07,3,1030.44,33.33,1.0
+SUP-016,Fitness – Africa Hub,2024-08,3,4667.14,66.67,1.0
+SUP-016,Fitness – Africa Hub,2024-09,3,3804.26,33.33,2.0
+SUP-016,Fitness – Africa Hub,2024-10,1,1651.68,0.0,1.0
+SUP-016,Fitness – Africa Hub,2024-12,1,607.88,0.0,4.0
+SUP-016,Fitness – Africa Hub,2025-01,3,727.77,66.67,0.67
+SUP-016,Fitness – Africa Hub,2025-02,3,3092.35,66.67,0.33
+SUP-016,Fitness – Africa Hub,2025-04,2,181.91,0.0,3.5
+SUP-016,Fitness – Africa Hub,2025-05,5,3531.63,40.0,1.0
+SUP-016,Fitness – Africa Hub,2025-06,1,373.14,0.0,2.0
+SUP-016,Fitness – Africa Hub,2025-07,4,4988.16,25.0,0.5
+SUP-016,Fitness – Africa Hub,2025-08,1,967.09,0.0,1.0
+SUP-016,Fitness – Africa Hub,2025-09,2,2097.68,50.0,1.0
+SUP-016,Fitness – Africa Hub,2025-11,2,496.47,100.0,-0.5
+SUP-016,Fitness – Africa Hub,2025-12,1,39.53,0.0,1.0
+SUP-017,Fitness – Europe Hub,2024-01,7,4011.09,57.14,0.43
+SUP-017,Fitness – Europe Hub,2024-02,7,3407.65,71.43,0.57
+SUP-017,Fitness – Europe Hub,2024-03,11,8601.48,63.64,0.82
+SUP-017,Fitness – Europe Hub,2024-04,8,8346.49,50.0,0.88
+SUP-017,Fitness – Europe Hub,2024-05,6,6534.91,33.33,0.67
+SUP-017,Fitness – Europe Hub,2024-06,9,9459.92,55.56,1.0
+SUP-017,Fitness – Europe Hub,2024-07,10,7401.58,40.0,1.5
+SUP-017,Fitness – Europe Hub,2024-08,6,4227.52,66.67,0.0
+SUP-017,Fitness – Europe Hub,2024-09,9,7543.8,44.44,0.89
+SUP-017,Fitness – Europe Hub,2024-10,10,10814.68,50.0,1.1
+SUP-017,Fitness – Europe Hub,2024-11,9,9998.77,33.33,2.0
+SUP-017,Fitness – Europe Hub,2024-12,12,9585.12,25.0,1.75
+SUP-017,Fitness – Europe Hub,2025-01,9,5664.56,66.67,0.78
+SUP-017,Fitness – Europe Hub,2025-02,4,4083.17,25.0,0.75
+SUP-017,Fitness – Europe Hub,2025-03,3,1556.95,66.67,0.33
+SUP-017,Fitness – Europe Hub,2025-04,6,3589.0,33.33,1.83
+SUP-017,Fitness – Europe Hub,2025-05,6,4791.47,50.0,1.17
+SUP-017,Fitness – Europe Hub,2025-06,7,3557.91,57.14,0.71
+SUP-017,Fitness – Europe Hub,2025-07,6,3725.32,83.33,-0.17
+SUP-017,Fitness – Europe Hub,2025-08,10,8497.17,50.0,1.1
+SUP-017,Fitness – Europe Hub,2025-09,14,9274.08,57.14,0.79
+SUP-017,Fitness – Europe Hub,2025-10,7,4268.29,57.14,0.14
+SUP-017,Fitness – Europe Hub,2025-11,6,1698.95,16.67,2.17
+SUP-017,Fitness – Europe Hub,2025-12,7,5661.53,71.43,0.43
+SUP-018,Fitness – LATAM Hub,2024-01,6,5158.94,33.33,1.67
+SUP-018,Fitness – LATAM Hub,2024-02,8,9433.78,12.5,2.25
+SUP-018,Fitness – LATAM Hub,2024-03,4,3570.05,25.0,0.75
+SUP-018,Fitness – LATAM Hub,2024-04,7,2616.5,28.57,1.43
+SUP-018,Fitness – LATAM Hub,2024-05,6,6096.04,33.33,1.17
+SUP-018,Fitness – LATAM Hub,2024-06,3,4616.9,66.67,1.0
+SUP-018,Fitness – LATAM Hub,2024-07,5,2306.13,0.0,3.0
+SUP-018,Fitness – LATAM Hub,2024-08,4,1870.24,25.0,1.0
+SUP-018,Fitness – LATAM Hub,2024-09,8,4465.71,25.0,1.38
+SUP-018,Fitness – LATAM Hub,2024-10,1,417.94,0.0,1.0
+SUP-018,Fitness – LATAM Hub,2024-11,4,5293.04,0.0,1.5
+SUP-018,Fitness – LATAM Hub,2024-12,7,9028.0,42.86,1.29
+SUP-018,Fitness – LATAM Hub,2025-01,3,1035.74,33.33,0.33
+SUP-018,Fitness – LATAM Hub,2025-02,4,3467.29,75.0,0.25
+SUP-018,Fitness – LATAM Hub,2025-03,4,3283.19,50.0,0.75
+SUP-018,Fitness – LATAM Hub,2025-04,3,3997.96,66.67,0.33
+SUP-018,Fitness – LATAM Hub,2025-05,3,1861.65,33.33,1.0
+SUP-018,Fitness – LATAM Hub,2025-06,10,9928.55,70.0,0.3
+SUP-018,Fitness – LATAM Hub,2025-07,8,4522.08,37.5,1.12
+SUP-018,Fitness – LATAM Hub,2025-08,6,4424.27,66.67,0.33
+SUP-018,Fitness – LATAM Hub,2025-09,4,5182.97,25.0,1.25
+SUP-018,Fitness – LATAM Hub,2025-10,5,6408.0,40.0,1.4
+SUP-018,Fitness – LATAM Hub,2025-11,6,5017.1,33.33,1.33
+SUP-018,Fitness – LATAM Hub,2025-12,3,3316.09,0.0,2.67
+SUP-019,Fitness – Pacific Asia Hub,2024-01,6,6441.04,50.0,0.83
+SUP-019,Fitness – Pacific Asia Hub,2024-02,6,1719.96,66.67,0.33
+SUP-019,Fitness – Pacific Asia Hub,2024-03,6,5948.29,16.67,1.83
+SUP-019,Fitness – Pacific Asia Hub,2024-04,8,7962.36,50.0,0.75
+SUP-019,Fitness – Pacific Asia Hub,2024-05,4,5187.77,50.0,0.25
+SUP-019,Fitness – Pacific Asia Hub,2024-06,8,6615.95,25.0,1.38
+SUP-019,Fitness – Pacific Asia Hub,2024-07,9,12342.69,44.44,0.89
+SUP-019,Fitness – Pacific Asia Hub,2024-08,8,6679.98,37.5,1.25
+SUP-019,Fitness – Pacific Asia Hub,2024-09,7,1755.54,42.86,0.71
+SUP-019,Fitness – Pacific Asia Hub,2024-10,6,6230.71,33.33,1.33
+SUP-019,Fitness – Pacific Asia Hub,2024-11,7,4194.92,42.86,1.57
+SUP-019,Fitness – Pacific Asia Hub,2024-12,5,4920.97,40.0,0.4
+SUP-019,Fitness – Pacific Asia Hub,2025-01,10,10157.73,50.0,1.0
+SUP-019,Fitness – Pacific Asia Hub,2025-02,4,2900.72,50.0,1.5
+SUP-019,Fitness – Pacific Asia Hub,2025-03,6,6420.84,66.67,0.83
+SUP-019,Fitness – Pacific Asia Hub,2025-04,12,8764.98,33.33,1.5
+SUP-019,Fitness – Pacific Asia Hub,2025-05,4,2144.65,50.0,2.0
+SUP-019,Fitness – Pacific Asia Hub,2025-06,4,3958.87,25.0,1.25
+SUP-019,Fitness – Pacific Asia Hub,2025-07,12,12277.27,33.33,1.17
+SUP-019,Fitness – Pacific Asia Hub,2025-08,8,4606.79,62.5,1.12
+SUP-019,Fitness – Pacific Asia Hub,2025-09,3,2139.67,66.67,0.67
+SUP-019,Fitness – Pacific Asia Hub,2025-10,6,4407.72,33.33,1.33
+SUP-019,Fitness – Pacific Asia Hub,2025-11,9,7785.92,22.22,1.67
+SUP-019,Fitness – Pacific Asia Hub,2025-12,5,4696.12,100.0,-0.6
+SUP-020,Fitness – USCA Hub,2024-01,5,5858.09,20.0,1.2
+SUP-020,Fitness – USCA Hub,2024-02,5,5173.53,60.0,0.4
+SUP-020,Fitness – USCA Hub,2024-03,7,8306.11,57.14,0.71
+SUP-020,Fitness – USCA Hub,2024-04,7,3524.38,57.14,0.43
+SUP-020,Fitness – USCA Hub,2024-05,4,4108.09,75.0,0.25
+SUP-020,Fitness – USCA Hub,2024-06,2,2254.92,0.0,1.5
+SUP-020,Fitness – USCA Hub,2024-07,2,1112.78,0.0,2.0
+SUP-020,Fitness – USCA Hub,2024-08,3,1582.87,66.67,0.33
+SUP-020,Fitness – USCA Hub,2024-09,5,4481.31,40.0,0.8
+SUP-020,Fitness – USCA Hub,2024-10,4,3749.13,75.0,1.0
+SUP-020,Fitness – USCA Hub,2024-11,3,1622.88,66.67,1.0
+SUP-020,Fitness – USCA Hub,2024-12,3,621.85,66.67,0.67
+SUP-020,Fitness – USCA Hub,2025-01,7,6287.22,42.86,1.14
+SUP-020,Fitness – USCA Hub,2025-02,1,1398.33,100.0,0.0
+SUP-020,Fitness – USCA Hub,2025-03,1,1835.16,0.0,3.0
+SUP-020,Fitness – USCA Hub,2025-04,1,61.35,100.0,0.0
+SUP-020,Fitness – USCA Hub,2025-05,5,7561.97,100.0,-0.4
+SUP-020,Fitness – USCA Hub,2025-06,3,2371.01,33.33,1.0
+SUP-020,Fitness – USCA Hub,2025-07,3,845.87,66.67,0.0
+SUP-020,Fitness – USCA Hub,2025-08,2,1543.88,50.0,1.5
+SUP-020,Fitness – USCA Hub,2025-09,3,1993.36,33.33,1.33
+SUP-020,Fitness – USCA Hub,2025-10,5,4927.11,40.0,1.2
+SUP-020,Fitness – USCA Hub,2025-11,7,4438.99,85.71,-0.29
+SUP-020,Fitness – USCA Hub,2025-12,3,1797.17,33.33,1.0
+SUP-021,Golf – Africa Hub,2024-01,1,527.15,100.0,0.0
+SUP-021,Golf – Africa Hub,2024-02,1,2492.15,100.0,0.0
+SUP-021,Golf – Africa Hub,2024-03,2,1951.92,50.0,1.0
+SUP-021,Golf – Africa Hub,2024-04,3,3864.22,66.67,0.67
+SUP-021,Golf – Africa Hub,2024-05,3,1072.51,33.33,0.67
+SUP-021,Golf – Africa Hub,2024-07,3,1864.01,66.67,0.33
+SUP-021,Golf – Africa Hub,2024-08,1,264.53,100.0,0.0
+SUP-021,Golf – Africa Hub,2024-09,4,1306.85,25.0,2.25
+SUP-021,Golf – Africa Hub,2024-10,1,1168.45,0.0,2.0
+SUP-021,Golf – Africa Hub,2024-11,4,4607.92,25.0,2.0
+SUP-021,Golf – Africa Hub,2024-12,3,3733.06,0.0,1.67
+SUP-021,Golf – Africa Hub,2025-01,3,2481.05,33.33,0.67
+SUP-021,Golf – Africa Hub,2025-02,3,1735.97,0.0,3.33
+SUP-021,Golf – Africa Hub,2025-03,1,197.35,0.0,2.0
+SUP-021,Golf – Africa Hub,2025-04,1,895.09,0.0,1.0
+SUP-021,Golf – Africa Hub,2025-05,1,358.83,0.0,1.0
+SUP-021,Golf – Africa Hub,2025-06,2,1701.57,50.0,1.0
+SUP-021,Golf – Africa Hub,2025-08,3,2779.76,33.33,1.33
+SUP-021,Golf – Africa Hub,2025-09,6,7592.65,0.0,2.0
+SUP-021,Golf – Africa Hub,2025-10,1,675.08,0.0,2.0
+SUP-021,Golf – Africa Hub,2025-11,2,2816.59,0.0,1.0
+SUP-021,Golf – Africa Hub,2025-12,4,2403.64,75.0,0.25
+SUP-022,Golf – Europe Hub,2024-01,6,5502.59,83.33,0.0
+SUP-022,Golf – Europe Hub,2024-02,4,6061.56,25.0,2.25
+SUP-022,Golf – Europe Hub,2024-03,10,9565.78,20.0,2.0
+SUP-022,Golf – Europe Hub,2024-04,11,6279.46,63.64,0.45
+SUP-022,Golf – Europe Hub,2024-05,2,1700.46,50.0,1.0
+SUP-022,Golf – Europe Hub,2024-06,11,13722.59,18.18,2.18
+SUP-022,Golf – Europe Hub,2024-07,2,3326.34,100.0,-0.5
+SUP-022,Golf – Europe Hub,2024-08,5,2058.82,60.0,1.2
+SUP-022,Golf – Europe Hub,2024-09,9,6719.38,44.44,1.33
+SUP-022,Golf – Europe Hub,2024-10,5,3558.75,80.0,1.0
+SUP-022,Golf – Europe Hub,2024-11,9,8326.22,44.44,1.11
+SUP-022,Golf – Europe Hub,2024-12,7,4500.99,71.43,0.29
+SUP-022,Golf – Europe Hub,2025-01,7,7511.89,85.71,0.14
+SUP-022,Golf – Europe Hub,2025-02,6,4955.33,16.67,1.83
+SUP-022,Golf – Europe Hub,2025-03,5,3355.34,20.0,1.4
+SUP-022,Golf – Europe Hub,2025-05,6,4521.64,50.0,0.67
+SUP-022,Golf – Europe Hub,2025-06,3,1029.51,100.0,-0.33
+SUP-022,Golf – Europe Hub,2025-07,8,6552.02,37.5,1.0
+SUP-022,Golf – Europe Hub,2025-08,10,7143.89,50.0,0.6
+SUP-022,Golf – Europe Hub,2025-09,8,10020.55,62.5,0.25
+SUP-022,Golf – Europe Hub,2025-10,5,6057.13,60.0,0.2
+SUP-022,Golf – Europe Hub,2025-11,5,6159.2,20.0,1.8
+SUP-022,Golf – Europe Hub,2025-12,12,9040.98,41.67,1.0
+SUP-023,Golf – LATAM Hub,2024-01,7,8350.11,14.29,1.43
+SUP-023,Golf – LATAM Hub,2024-02,3,2399.23,66.67,0.67
+SUP-023,Golf – LATAM Hub,2024-03,7,5233.8,28.57,1.14
+SUP-023,Golf – LATAM Hub,2024-04,5,5056.49,60.0,0.4
+SUP-023,Golf – LATAM Hub,2024-05,8,8872.74,37.5,1.12
+SUP-023,Golf – LATAM Hub,2024-06,10,8298.82,30.0,1.5
+SUP-023,Golf – LATAM Hub,2024-07,8,6052.43,25.0,1.38
+SUP-023,Golf – LATAM Hub,2024-08,6,7159.66,16.67,1.33
+SUP-023,Golf – LATAM Hub,2024-09,5,6198.9,60.0,1.2
+SUP-023,Golf – LATAM Hub,2024-10,3,1623.95,33.33,1.67
+SUP-023,Golf – LATAM Hub,2024-11,8,5852.18,37.5,1.0
+SUP-023,Golf – LATAM Hub,2024-12,9,8708.78,22.22,1.67
+SUP-023,Golf – LATAM Hub,2025-01,7,6680.69,42.86,0.71
+SUP-023,Golf – LATAM Hub,2025-02,4,4638.68,25.0,1.5
+SUP-023,Golf – LATAM Hub,2025-03,10,11386.56,40.0,1.0
+SUP-023,Golf – LATAM Hub,2025-04,5,2402.37,40.0,1.8
+SUP-023,Golf – LATAM Hub,2025-05,3,3890.1,33.33,1.67
+SUP-023,Golf – LATAM Hub,2025-06,6,7424.71,33.33,1.33
+SUP-023,Golf – LATAM Hub,2025-07,6,6041.31,33.33,0.67
+SUP-023,Golf – LATAM Hub,2025-08,6,2082.89,16.67,1.83
+SUP-023,Golf – LATAM Hub,2025-09,4,3310.92,25.0,1.0
+SUP-023,Golf – LATAM Hub,2025-10,3,3716.45,33.33,1.33
+SUP-023,Golf – LATAM Hub,2025-11,4,2783.68,25.0,1.25
+SUP-023,Golf – LATAM Hub,2025-12,6,5484.61,50.0,0.83
+SUP-024,Golf – Pacific Asia Hub,2024-01,3,908.75,66.67,0.33
+SUP-024,Golf – Pacific Asia Hub,2024-02,5,3776.7,80.0,0.6
+SUP-024,Golf – Pacific Asia Hub,2024-03,8,7078.3,62.5,0.5
+SUP-024,Golf – Pacific Asia Hub,2024-04,8,6345.0,50.0,1.38
+SUP-024,Golf – Pacific Asia Hub,2024-05,14,15875.23,42.86,1.14
+SUP-024,Golf – Pacific Asia Hub,2024-06,2,2887.67,100.0,0.0
+SUP-024,Golf – Pacific Asia Hub,2024-07,6,5104.9,33.33,1.83
+SUP-024,Golf – Pacific Asia Hub,2024-08,6,6225.88,66.67,0.83
+SUP-024,Golf – Pacific Asia Hub,2024-09,2,402.03,100.0,-0.5
+SUP-024,Golf – Pacific Asia Hub,2024-10,5,5391.21,20.0,2.0
+SUP-024,Golf – Pacific Asia Hub,2024-11,7,7612.48,42.86,1.14
+SUP-024,Golf – Pacific Asia Hub,2024-12,7,8358.12,57.14,0.57
+SUP-024,Golf – Pacific Asia Hub,2025-01,10,4924.82,50.0,0.7
+SUP-024,Golf – Pacific Asia Hub,2025-02,5,4274.22,40.0,1.2
+SUP-024,Golf – Pacific Asia Hub,2025-03,5,5296.91,80.0,0.4
+SUP-024,Golf – Pacific Asia Hub,2025-04,8,4671.41,12.5,1.88
+SUP-024,Golf – Pacific Asia Hub,2025-05,5,3066.73,60.0,0.2
+SUP-024,Golf – Pacific Asia Hub,2025-06,4,3654.51,75.0,0.5
+SUP-024,Golf – Pacific Asia Hub,2025-07,4,5340.5,25.0,1.75
+SUP-024,Golf – Pacific Asia Hub,2025-08,5,7009.95,40.0,1.0
+SUP-024,Golf – Pacific Asia Hub,2025-09,7,5798.42,42.86,0.86
+SUP-024,Golf – Pacific Asia Hub,2025-10,4,3825.33,75.0,0.5
+SUP-024,Golf – Pacific Asia Hub,2025-11,7,5818.81,28.57,0.86
+SUP-024,Golf – Pacific Asia Hub,2025-12,12,10165.87,50.0,0.75
+SUP-025,Golf – USCA Hub,2024-01,1,1197.82,0.0,2.0
+SUP-025,Golf – USCA Hub,2024-02,1,1313.45,0.0,1.0
+SUP-025,Golf – USCA Hub,2024-03,7,3739.25,71.43,0.71
+SUP-025,Golf – USCA Hub,2024-04,6,4590.83,66.67,0.5
+SUP-025,Golf – USCA Hub,2024-05,3,3862.58,66.67,0.67
+SUP-025,Golf – USCA Hub,2024-06,6,5702.58,33.33,1.83
+SUP-025,Golf – USCA Hub,2024-07,5,6565.0,60.0,0.6
+SUP-025,Golf – USCA Hub,2024-08,2,3086.3,100.0,-0.5
+SUP-025,Golf – USCA Hub,2024-09,2,2208.05,100.0,0.0
+SUP-025,Golf – USCA Hub,2024-10,6,6060.0,50.0,1.17
+SUP-025,Golf – USCA Hub,2024-11,2,1412.39,50.0,1.0
+SUP-025,Golf – USCA Hub,2024-12,2,581.5,100.0,-0.5
+SUP-025,Golf – USCA Hub,2025-01,8,5980.2,50.0,1.25
+SUP-025,Golf – USCA Hub,2025-02,5,5344.12,60.0,0.8
+SUP-025,Golf – USCA Hub,2025-03,6,4924.72,50.0,0.83
+SUP-025,Golf – USCA Hub,2025-04,8,8272.58,37.5,1.12
+SUP-025,Golf – USCA Hub,2025-05,4,5122.22,75.0,0.0
+SUP-025,Golf – USCA Hub,2025-06,5,3365.49,40.0,1.0
+SUP-025,Golf – USCA Hub,2025-07,5,3457.53,80.0,0.2
+SUP-025,Golf – USCA Hub,2025-08,2,2500.61,100.0,0.0
+SUP-025,Golf – USCA Hub,2025-09,2,1854.24,50.0,2.5
+SUP-025,Golf – USCA Hub,2025-10,3,3080.27,0.0,2.67
+SUP-025,Golf – USCA Hub,2025-11,4,4391.81,50.0,0.75
+SUP-025,Golf – USCA Hub,2025-12,3,1320.14,0.0,2.33
+SUP-026,Outdoors – Africa Hub,2024-01,1,1611.82,100.0,0.0
+SUP-026,Outdoors – Africa Hub,2024-03,3,3021.94,66.67,0.0
+SUP-026,Outdoors – Africa Hub,2024-04,2,3041.21,0.0,3.0
+SUP-026,Outdoors – Africa Hub,2024-05,2,2859.93,50.0,1.5
+SUP-026,Outdoors – Africa Hub,2024-06,2,2525.18,50.0,1.0
+SUP-026,Outdoors – Africa Hub,2024-07,2,339.75,0.0,2.0
+SUP-026,Outdoors – Africa Hub,2024-08,3,3678.63,66.67,0.33
+SUP-026,Outdoors – Africa Hub,2024-10,2,1219.79,100.0,-1.0
+SUP-026,Outdoors – Africa Hub,2024-11,4,2651.51,50.0,0.5
+SUP-026,Outdoors – Africa Hub,2024-12,2,2893.48,0.0,2.0
+SUP-026,Outdoors – Africa Hub,2025-01,2,1621.43,0.0,1.5
+SUP-026,Outdoors – Africa Hub,2025-02,1,852.38,0.0,5.0
+SUP-026,Outdoors – Africa Hub,2025-03,1,235.16,100.0,0.0
+SUP-026,Outdoors – Africa Hub,2025-04,1,1124.5,0.0,2.0
+SUP-026,Outdoors – Africa Hub,2025-05,1,926.64,0.0,5.0
+SUP-026,Outdoors – Africa Hub,2025-06,2,803.99,0.0,1.0
+SUP-026,Outdoors – Africa Hub,2025-07,2,2914.52,100.0,-0.5
+SUP-026,Outdoors – Africa Hub,2025-09,2,2005.43,0.0,2.5
+SUP-026,Outdoors – Africa Hub,2025-10,3,3119.89,33.33,0.67
+SUP-026,Outdoors – Africa Hub,2025-11,2,2191.27,0.0,4.0
+SUP-026,Outdoors – Africa Hub,2025-12,3,2496.23,0.0,1.0
+SUP-027,Outdoors – Europe Hub,2024-01,8,7553.7,62.5,1.0
+SUP-027,Outdoors – Europe Hub,2024-02,8,6699.5,62.5,0.25
+SUP-027,Outdoors – Europe Hub,2024-03,11,9676.82,54.55,0.55
+SUP-027,Outdoors – Europe Hub,2024-04,7,8285.33,57.14,0.71
+SUP-027,Outdoors – Europe Hub,2024-05,9,11295.98,44.44,1.33
+SUP-027,Outdoors – Europe Hub,2024-06,7,6369.9,28.57,1.0
+SUP-027,Outdoors – Europe Hub,2024-07,7,7183.28,57.14,0.43
+SUP-027,Outdoors – Europe Hub,2024-08,7,5522.63,42.86,0.43
+SUP-027,Outdoors – Europe Hub,2024-09,5,3346.12,100.0,-0.2
+SUP-027,Outdoors – Europe Hub,2024-10,7,7839.45,85.71,0.57
+SUP-027,Outdoors – Europe Hub,2024-11,6,7386.14,66.67,0.5
+SUP-027,Outdoors – Europe Hub,2024-12,9,5941.78,33.33,1.22
+SUP-027,Outdoors – Europe Hub,2025-01,10,9419.9,50.0,0.6
+SUP-027,Outdoors – Europe Hub,2025-02,5,4664.29,40.0,1.0
+SUP-027,Outdoors – Europe Hub,2025-03,6,2802.25,66.67,0.33
+SUP-027,Outdoors – Europe Hub,2025-04,9,9475.84,55.56,0.22
+SUP-027,Outdoors – Europe Hub,2025-05,5,2684.42,80.0,0.4
+SUP-027,Outdoors – Europe Hub,2025-06,10,7014.18,60.0,1.2
+SUP-027,Outdoors – Europe Hub,2025-07,15,15032.2,40.0,1.0
+SUP-027,Outdoors – Europe Hub,2025-08,4,2581.52,50.0,1.25
+SUP-027,Outdoors – Europe Hub,2025-09,8,5667.1,50.0,0.75
+SUP-027,Outdoors – Europe Hub,2025-10,11,9442.44,63.64,0.18
+SUP-027,Outdoors – Europe Hub,2025-11,5,4431.53,40.0,1.4
+SUP-027,Outdoors – Europe Hub,2025-12,10,7633.97,30.0,1.5
+SUP-028,Outdoors – LATAM Hub,2024-01,7,4343.31,42.86,1.43
+SUP-028,Outdoors – LATAM Hub,2024-02,5,4331.22,80.0,0.2
+SUP-028,Outdoors – LATAM Hub,2024-03,8,8350.29,37.5,1.5
+SUP-028,Outdoors – LATAM Hub,2024-04,6,6142.06,33.33,1.33
+SUP-028,Outdoors – LATAM Hub,2024-05,4,2369.86,50.0,2.25
+SUP-028,Outdoors – LATAM Hub,2024-06,2,2689.78,0.0,1.5
+SUP-028,Outdoors – LATAM Hub,2024-07,5,1956.26,20.0,1.4
+SUP-028,Outdoors – LATAM Hub,2024-08,3,2084.1,33.33,1.67
+SUP-028,Outdoors – LATAM Hub,2024-09,6,2568.28,16.67,1.33
+SUP-028,Outdoors – LATAM Hub,2024-10,4,3847.17,25.0,0.75
+SUP-028,Outdoors – LATAM Hub,2024-11,2,881.87,0.0,2.5
+SUP-028,Outdoors – LATAM Hub,2024-12,7,7973.48,0.0,2.14
+SUP-028,Outdoors – LATAM Hub,2025-01,8,8697.01,25.0,1.25
+SUP-028,Outdoors – LATAM Hub,2025-02,10,9987.27,30.0,1.3
+SUP-028,Outdoors – LATAM Hub,2025-03,7,2377.83,14.29,1.14
+SUP-028,Outdoors – LATAM Hub,2025-04,4,5223.9,25.0,0.75
+SUP-028,Outdoors – LATAM Hub,2025-05,7,4727.17,28.57,1.29
+SUP-028,Outdoors – LATAM Hub,2025-06,5,3247.71,20.0,1.2
+SUP-028,Outdoors – LATAM Hub,2025-07,3,1527.16,0.0,2.0
+SUP-028,Outdoors – LATAM Hub,2025-08,4,2125.56,75.0,1.0
+SUP-028,Outdoors – LATAM Hub,2025-09,4,1512.36,25.0,1.25
+SUP-028,Outdoors – LATAM Hub,2025-10,8,9536.53,37.5,1.0
+SUP-028,Outdoors – LATAM Hub,2025-11,7,6335.16,42.86,1.0
+SUP-028,Outdoors – LATAM Hub,2025-12,3,946.21,33.33,2.0
+SUP-029,Outdoors – Pacific Asia Hub,2024-01,2,786.6,50.0,0.5
+SUP-029,Outdoors – Pacific Asia Hub,2024-02,3,2683.68,66.67,0.33
+SUP-029,Outdoors – Pacific Asia Hub,2024-03,9,7764.66,22.22,2.44
+SUP-029,Outdoors – Pacific Asia Hub,2024-04,10,7711.36,70.0,0.2
+SUP-029,Outdoors – Pacific Asia Hub,2024-05,6,5444.06,50.0,1.0
+SUP-029,Outdoors – Pacific Asia Hub,2024-06,6,5609.37,33.33,1.5
+SUP-029,Outdoors – Pacific Asia Hub,2024-07,5,5963.62,60.0,0.4
+SUP-029,Outdoors – Pacific Asia Hub,2024-08,6,2518.44,66.67,0.0
+SUP-029,Outdoors – Pacific Asia Hub,2024-09,8,8529.6,12.5,2.38
+SUP-029,Outdoors – Pacific Asia Hub,2024-10,6,3458.7,50.0,1.5
+SUP-029,Outdoors – Pacific Asia Hub,2024-11,5,3967.02,40.0,1.2
+SUP-029,Outdoors – Pacific Asia Hub,2024-12,3,830.34,33.33,0.67
+SUP-029,Outdoors – Pacific Asia Hub,2025-01,4,1998.61,25.0,1.5
+SUP-029,Outdoors – Pacific Asia Hub,2025-02,5,3617.1,80.0,0.2
+SUP-029,Outdoors – Pacific Asia Hub,2025-03,7,4736.18,42.86,0.86
+SUP-029,Outdoors – Pacific Asia Hub,2025-04,8,8204.43,50.0,0.88
+SUP-029,Outdoors – Pacific Asia Hub,2025-05,5,2535.05,20.0,2.2
+SUP-029,Outdoors – Pacific Asia Hub,2025-06,5,4625.54,60.0,0.2
+SUP-029,Outdoors – Pacific Asia Hub,2025-07,12,10365.11,58.33,0.5
+SUP-029,Outdoors – Pacific Asia Hub,2025-08,12,10642.08,58.33,0.75
+SUP-029,Outdoors – Pacific Asia Hub,2025-09,9,10713.57,33.33,0.56
+SUP-029,Outdoors – Pacific Asia Hub,2025-10,3,3136.15,66.67,0.0
+SUP-029,Outdoors – Pacific Asia Hub,2025-11,2,535.5,50.0,2.0
+SUP-029,Outdoors – Pacific Asia Hub,2025-12,8,8699.92,25.0,1.5
+SUP-030,Outdoors – USCA Hub,2024-01,4,3307.93,75.0,0.0
+SUP-030,Outdoors – USCA Hub,2024-02,2,2112.18,100.0,0.0
+SUP-030,Outdoors – USCA Hub,2024-03,4,3120.13,25.0,1.75
+SUP-030,Outdoors – USCA Hub,2024-04,5,4667.81,80.0,0.2
+SUP-030,Outdoors – USCA Hub,2024-05,9,6647.6,22.22,1.22
+SUP-030,Outdoors – USCA Hub,2024-06,4,3003.73,75.0,0.25
+SUP-030,Outdoors – USCA Hub,2024-07,2,2228.39,50.0,1.5
+SUP-030,Outdoors – USCA Hub,2024-08,3,1664.11,33.33,2.0
+SUP-030,Outdoors – USCA Hub,2024-09,1,365.39,100.0,0.0
+SUP-030,Outdoors – USCA Hub,2024-10,4,3572.69,50.0,1.25
+SUP-030,Outdoors – USCA Hub,2024-11,9,8382.36,55.56,1.11
+SUP-030,Outdoors – USCA Hub,2024-12,2,1387.25,50.0,0.0
+SUP-030,Outdoors – USCA Hub,2025-01,5,1333.08,60.0,0.4
+SUP-030,Outdoors – USCA Hub,2025-02,2,2514.07,100.0,-0.5
+SUP-030,Outdoors – USCA Hub,2025-03,3,1036.0,33.33,1.67
+SUP-030,Outdoors – USCA Hub,2025-04,1,560.74,0.0,5.0
+SUP-030,Outdoors – USCA Hub,2025-05,1,157.62,0.0,1.0
+SUP-030,Outdoors – USCA Hub,2025-06,6,6018.34,50.0,1.67
+SUP-030,Outdoors – USCA Hub,2025-07,3,1979.58,66.67,1.0
+SUP-030,Outdoors – USCA Hub,2025-08,3,3168.39,0.0,2.0
+SUP-030,Outdoors – USCA Hub,2025-09,2,757.53,50.0,1.0
+SUP-030,Outdoors – USCA Hub,2025-10,3,2406.85,0.0,2.0
+SUP-030,Outdoors – USCA Hub,2025-11,4,2753.96,50.0,0.5
+SUP-030,Outdoors – USCA Hub,2025-12,8,9542.23,37.5,1.0

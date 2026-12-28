@@ -1,0 +1,5 @@
+shipping_mode,shipment_count,total_spend,on_time_pct,late_pct,avg_scheduled_days,avg_actual_days,avg_delay_days
+First Class,628,544146.69,17.04,82.96,1.0,2.75,1.75
+Second Class,808,695927.03,31.93,68.07,2.0,3.32,1.32
+Same Day,231,204911.16,48.05,51.95,0.0,1.2,1.2
+Standard Class,1933,1690222.09,58.41,41.59,4.0,4.67,0.67

@@ -1,0 +1,120 @@
+{
+  "total_records": 3600,
+  "unique_orders": 3600,
+  "unique_products": 72,
+  "unique_categories": 18,
+  "unique_countries": 21,
+  "unique_supplier_nodes": 30,
+  "total_procurement_spend": 3135206.97,
+  "avg_order_value": 870.89,
+  "total_units_ordered": 14482,
+  "on_time_delivery_pct": 44.58,
+  "late_delivery_pct": 55.42,
+  "avg_delivery_delay_days": 1.04,
+  "delay_bucket_counts": {
+    "Minor Delay (1-2d)": 1296,
+    "On Time": 992,
+    "Moderate Delay (3-5d)": 699,
+    "Early": 613
+  },
+  "top_categories_by_spend": [
+    {
+      "category_name": "Audio & Comms",
+      "total_spend": 224166.46,
+      "total_qty": 826
+    },
+    {
+      "category_name": "Power Systems",
+      "total_spend": 207523.93,
+      "total_qty": 802
+    },
+    {
+      "category_name": "Smart Sensors",
+      "total_spend": 191455.63,
+      "total_qty": 735
+    },
+    {
+      "category_name": "Accessories",
+      "total_spend": 188250.63,
+      "total_qty": 888
+    },
+    {
+      "category_name": "Shop By Sport",
+      "total_spend": 187024.12,
+      "total_qty": 858
+    }
+  ],
+  "regional_breakdown": [
+    {
+      "market": "Europe",
+      "total_spend": 892014.56,
+      "orders": 1036,
+      "late_rate": 0.4864864864864865
+    },
+    {
+      "market": "Pacific Asia",
+      "total_spend": 798972.1,
+      "orders": 916,
+      "late_rate": 0.5207423580786026
+    },
+    {
+      "market": "LATAM",
+      "total_spend": 666977.41,
+      "orders": 781,
+      "late_rate": 0.6581306017925737
+    },
+    {
+      "market": "USCA",
+      "total_spend": 519039.07,
+      "orders": 578,
+      "late_rate": 0.5363321799307958
+    },
+    {
+      "market": "Africa",
+      "total_spend": 258203.83,
+      "orders": 289,
+      "late_rate": 0.657439446366782
+    }
+  ],
+  "shipping_mode_breakdown": [
+    {
+      "shipping_mode": "First Class",
+      "shipments": 628,
+      "late_pct": 0.8296178343949044,
+      "avg_actual_days": 2.751592356687898,
+      "avg_sched_days": 1.0
+    },
+    {
+      "shipping_mode": "Second Class",
+      "shipments": 808,
+      "late_pct": 0.6806930693069307,
+      "avg_actual_days": 3.3205445544554455,
+      "avg_sched_days": 2.0
+    },
+    {
+      "shipping_mode": "Same Day",
+      "shipments": 231,
+      "late_pct": 0.5194805194805194,
+      "avg_actual_days": 1.2034632034632036,
+      "avg_sched_days": 0.0
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "shipments": 1933,
+      "late_pct": 0.4159337816864977,
+      "avg_actual_days": 4.66735644076565,
+      "avg_sched_days": 4.0
+    }
+  ],
+  "charts_generated": [
+    "01_supplier_on_time_performance.png",
+    "02_monthly_spend_and_delay_trend.png",
+    "03_delivery_delay_distribution.png",
+    "04_shipping_mode_performance.png",
+    "05_category_spend_breakdown.png",
+    "06_regional_concentration.png",
+    "07_demand_and_order_value_dist.png",
+    "08_correlation_heatmap.png"
+  ],
+  "data_origin": "SIMULATED_SCENARIO"
+}

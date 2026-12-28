@@ -1,0 +1,226 @@
+{
+  "delay_prediction": {
+    "task": "Shipment Delay Prediction (Binary Classification)",
+    "split_strategy": "Chronological 80/20 split by order_date (no random leakage)",
+    "train_rows": 2880,
+    "test_rows": 720,
+    "train_date_range": [
+      "2024-01-01",
+      "2025-08-08"
+    ],
+    "test_date_range": [
+      "2025-08-08",
+      "2025-12-31"
+    ],
+    "excluded_leakage_columns": [
+      "days_shipping_real",
+      "delay_bucket",
+      "delivery_delay_days",
+      "delivery_status",
+      "is_late_delivery",
+      "late_delivery_risk",
+      "order_status",
+      "shipping_date"
+    ],
+    "features_used": [
+      "shipping_mode",
+      "category_name",
+      "market",
+      "order_region",
+      "country_iso3",
+      "customer_segment",
+      "days_shipment_scheduled",
+      "order_item_quantity",
+      "procurement_spend",
+      "order_item_discount_rate",
+      "order_month",
+      "order_quarter",
+      "order_day_of_week",
+      "is_weekend_order",
+      "lpi_overall",
+      "lpi_customs",
+      "lpi_infrastructure",
+      "lpi_timeliness"
+    ],
+    "best_model": "Logistic Regression",
+    "best_roc_auc": 0.719,
+    "best_accuracy": 0.6542,
+    "best_f1": 0.706,
+    "model_comparison": [
+      {
+        "model_name": "Logistic Regression",
+        "accuracy": 0.6542,
+        "precision": 0.6689,
+        "recall": 0.7475,
+        "f1_score": 0.706,
+        "roc_auc": 0.719,
+        "confusion_matrix": [
+          [
+            172,
+            148
+          ],
+          [
+            101,
+            299
+          ]
+        ]
+      },
+      {
+        "model_name": "XGBoost",
+        "accuracy": 0.6583,
+        "precision": 0.675,
+        "recall": 0.7425,
+        "f1_score": 0.7071,
+        "roc_auc": 0.718,
+        "confusion_matrix": [
+          [
+            177,
+            143
+          ],
+          [
+            103,
+            297
+          ]
+        ]
+      },
+      {
+        "model_name": "Random Forest (XGB-RF)",
+        "accuracy": 0.6458,
+        "precision": 0.6722,
+        "recall": 0.7075,
+        "f1_score": 0.6894,
+        "roc_auc": 0.7124,
+        "confusion_matrix": [
+          [
+            182,
+            138
+          ],
+          [
+            117,
+            283
+          ]
+        ]
+      },
+      {
+        "model_name": "Decision Tree",
+        "accuracy": 0.6528,
+        "precision": 0.6786,
+        "recall": 0.7125,
+        "f1_score": 0.6951,
+        "roc_auc": 0.6868,
+        "confusion_matrix": [
+          [
+            185,
+            135
+          ],
+          [
+            115,
+            285
+          ]
+        ]
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "shipping_mode_First Class",
+        "importance": 0.0817
+      },
+      {
+        "feature": "shipping_mode_Same Day",
+        "importance": 0.0663
+      },
+      {
+        "feature": "country_iso3_NLD",
+        "importance": 0.0398
+      },
+      {
+        "feature": "shipping_mode_Standard Class",
+        "importance": 0.0373
+      },
+      {
+        "feature": "country_iso3_BRA",
+        "importance": 0.0371
+      },
+      {
+        "feature": "shipping_mode_Second Class",
+        "importance": 0.0369
+      },
+      {
+        "feature": "category_name_Accessories",
+        "importance": 0.035
+      },
+      {
+        "feature": "country_iso3_FRA",
+        "importance": 0.0347
+      },
+      {
+        "feature": "category_name_Men's Footwear",
+        "importance": 0.0312
+      },
+      {
+        "feature": "country_iso3_CHL",
+        "importance": 0.0265
+      },
+      {
+        "feature": "order_region_Oceania",
+        "importance": 0.0256
+      },
+      {
+        "feature": "country_iso3_AUS",
+        "importance": 0.0256
+      }
+    ],
+    "model_artifact_path": "C:\\Users\\Hrutuja Champanerkar\\Downloads\\project\\NEXUS-Supply-Chain-Intelligence\\models\\delay_prediction_model.joblib",
+    "limitations": "Model uses pre-dispatch features only. True carrier telemetry, port congestion, and weather feeds are not present in public datasets."
+  },
+  "demand_forecasting": {
+    "task": "Monthly Aggregate Demand Forecasting",
+    "split_strategy": "Chronological holdout (last 6 months)",
+    "total_months": 24,
+    "train_months": 18,
+    "test_months": 6,
+    "best_model": "XGBoost Regressor",
+    "best_mae": 43.14,
+    "best_rmse": 50.09,
+    "best_mape_pct": 7.05,
+    "model_comparison": [
+      {
+        "model_name": "XGBoost Regressor",
+        "mae": 43.14,
+        "rmse": 50.09,
+        "mape_pct": 7.05
+      },
+      {
+        "model_name": "Ridge Lag Regression",
+        "mae": 50.39,
+        "rmse": 65.27,
+        "mape_pct": 8.01
+      },
+      {
+        "model_name": "Exponential Smoothing",
+        "mae": 60.41,
+        "rmse": 75.45,
+        "mape_pct": 9.35
+      },
+      {
+        "model_name": "Moving Average (3M)",
+        "mae": 66.15,
+        "rmse": 81.06,
+        "mape_pct": 10.23
+      }
+    ],
+    "trailing_6m_avg_units": 614.2,
+    "forecast_6m_avg_units": 573.6,
+    "forecast_growth_factor": 0.934,
+    "future_horizon_months": 6,
+    "limitations": "24-month aggregate history limits deep seasonal decomposition; statsmodels ARIMA C-extension is disabled on WDAC-restricted Windows hosts."
+  },
+  "stockout_risk": {
+    "total_skus_scored": 72,
+    "demand_growth_factor_applied": 0.934,
+    "high_risk_count": 6,
+    "medium_risk_count": 0,
+    "low_risk_count": 66,
+    "total_adjusted_reorder_units": 60
+  }
+}

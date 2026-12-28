@@ -1,0 +1,51 @@
+{
+  "raw_row_count": 3600,
+  "raw_column_count": 41,
+  "final_row_count": 3600,
+  "final_column_count": 46,
+  "exact_duplicates_removed": 0,
+  "order_item_duplicates_removed": 0,
+  "invalid_dates_parsed_as_nat": 0,
+  "rows_dropped_invalid_order_date": 0,
+  "rows_dropped_nonpositive_qty": 0,
+  "rows_dropped_negative_total": 0,
+  "shipping_before_order_fixed": 0,
+  "missing_values_before": {},
+  "missing_values_after": {},
+  "completeness_score_pct": 100.0,
+  "unmapped_countries": [],
+  "unmapped_country_count": 0,
+  "outliers_flagged_iqr": {
+    "order_item_total": {
+      "count": 33,
+      "pct": 0.92,
+      "lower": -1105.0,
+      "upper": 2707.97
+    },
+    "days_shipping_real": {
+      "count": 52,
+      "pct": 1.44,
+      "lower": 0.0,
+      "upper": 8.0
+    },
+    "order_item_quantity": {
+      "count": 0,
+      "pct": 0.0,
+      "lower": -4.0,
+      "upper": 12.0
+    },
+    "benefit_per_order": {
+      "count": 240,
+      "pct": 6.67,
+      "lower": -214.14,
+      "upper": 415.04
+    }
+  },
+  "validation_passed": true,
+  "date_range": {
+    "min": "2024-01-01 00:00:00",
+    "max": "2025-12-31 00:00:00"
+  },
+  "data_origin": "SIMULATED_SCENARIO",
+  "source_path": "C:\\Users\\Hrutuja Champanerkar\\Downloads\\project\\NEXUS-Supply-Chain-Intelligence\\data\\sample\\simulated_dataco_sample.csv"
+}

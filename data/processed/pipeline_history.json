@@ -1,0 +1,38 @@
+[
+  {
+    "run_id": "RUN-20261228-150051",
+    "started_at": "2026-12-28T15:00:47.362706+00:00",
+    "duration_seconds": 4.07,
+    "status": "SUCCESS",
+    "data_origin": "SIMULATED_SCENARIO",
+    "raw_records": 3600,
+    "processed_records": 3600,
+    "failed_records": 0,
+    "completeness_score_pct": 100.0,
+    "suppliers_scored": 30,
+    "skus_analyzed": 72,
+    "best_delay_model": "Logistic Regression",
+    "best_delay_auc": 0.719,
+    "best_forecast_model": "XGBoost Regressor",
+    "best_forecast_mape_pct": 7.05,
+    "warehouse_tables_loaded": 14
+  },
+  {
+    "run_id": "RUN-20261228-150020",
+    "started_at": "2026-12-28T15:00:17.338597+00:00",
+    "duration_seconds": 3.33,
+    "status": "SUCCESS",
+    "data_origin": "SIMULATED_SCENARIO",
+    "raw_records": 120,
+    "processed_records": 120,
+    "failed_records": 0,
+    "completeness_score_pct": 100.0,
+    "suppliers_scored": 25,
+    "skus_analyzed": 56,
+    "best_delay_model": "Decision Tree",
+    "best_delay_auc": 0.7222,
+    "best_forecast_model": "XGBoost Regressor",
+    "best_forecast_mape_pct": 52.33,
+    "warehouse_tables_loaded": 14
+  }
+]

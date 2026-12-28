@@ -1,0 +1,47 @@
+{
+  "supplier_intelligence": {
+    "total_supplier_nodes": 30,
+    "avg_performance_score": 61.1,
+    "high_performing_count": 0,
+    "reliable_count": 17,
+    "needs_monitoring_count": 13,
+    "high_risk_count": 0,
+    "top_supplier": {
+      "supplier_node_id": "SUP-020",
+      "supplier_node_name": "Fitness \u2013 USCA Hub",
+      "performance_score": 69.17,
+      "on_time_delivery_pct": 54.95
+    },
+    "lowest_supplier": {
+      "supplier_node_id": "SUP-001",
+      "supplier_node_name": "Apparel \u2013 Africa Hub",
+      "performance_score": 50.49,
+      "on_time_delivery_pct": 24.49
+    },
+    "spend_hhi": 382.49,
+    "spend_concentration_label": "Unconcentrated (Low Risk)",
+    "scoring_weights": {
+      "on_time_delivery": 0.35,
+      "delay_penalty": 0.2,
+      "fulfillment_rate": 0.15,
+      "delay_consistency": 0.15,
+      "macro_lpi_reliability": 0.15
+    },
+    "provenance_note": "Derived fulfillment nodes (Department-Market hubs) tagged DERIVED_ANALYTICAL; does not assert external vendor financial health."
+  },
+  "procurement_intelligence": {
+    "total_procurement_spend": 3135206.97,
+    "total_orders": 3600,
+    "average_order_value": 870.89,
+    "total_discount_value": 207131.14,
+    "category_count": 18,
+    "category_hhi": 563.25,
+    "pareto_80pct_supplier_count": 20,
+    "latest_month": "2025-12",
+    "latest_month_spend": 147463.32,
+    "latest_mom_growth_pct": 17.53,
+    "avg_mom_growth_pct": 2.39,
+    "total_estimated_savings_usd": 37962.39,
+    "recommendations_count": 3
+  }
+}

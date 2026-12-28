@@ -1,0 +1,16 @@
+{
+  "pipeline_name": "nexus_phase2_etl_eda",
+  "status": "SUCCESS",
+  "started_at": "2026-12-28T15:00:47.362706+00:00",
+  "duration_seconds": 2.48,
+  "data_origin": "SIMULATED_SCENARIO",
+  "orders_source": "C:\\Users\\Hrutuja Champanerkar\\Downloads\\project\\NEXUS-Supply-Chain-Intelligence\\data\\sample\\simulated_dataco_sample.csv",
+  "lpi_source": "worldbank_lpi_2023_bundled_snapshot",
+  "lpi_countries": 56,
+  "supply_chain_sample_source": "not_provided",
+  "raw_records": 3600,
+  "processed_records": 3600,
+  "failed_or_dropped_records": 0,
+  "completeness_score_pct": 100.0,
+  "eda_charts_generated": 8
+}

@@ -1,0 +1,42 @@
+{
+  "inventory_intelligence": {
+    "total_skus": 72,
+    "total_inventory_value": 454581.61,
+    "avg_inventory_turnover": 7.4,
+    "avg_days_of_supply": 99.8,
+    "critical_stockout_risk_count": 6,
+    "low_stock_count": 0,
+    "optimal_count": 36,
+    "excess_inventory_count": 30,
+    "total_recommended_reorder_units": 56,
+    "thresholds": {
+      "service_level_z": 1.65,
+      "critical_days_threshold": 10.0,
+      "low_stock_days_threshold": 20.0,
+      "excess_days_threshold": 90.0
+    },
+    "provenance_note": "Demand and lead-time stats are derived from orders_clean.csv; opening stock-on-hand balances are clearly flagged SIMULATED_SCENARIO because DataCo lacks warehouse stock balances."
+  },
+  "shipment_intelligence": {
+    "total_shipments": 3600,
+    "on_time_shipments": 1605,
+    "late_shipments": 1995,
+    "on_time_delivery_pct": 44.58,
+    "late_delivery_pct": 55.42,
+    "avg_delay_days": 1.04,
+    "total_corridors": 21,
+    "critical_corridors": 5,
+    "worst_corridor": {
+      "order_country": "Nigeria",
+      "country_iso3": "NGA",
+      "late_pct": 73.15,
+      "avg_delay_days": 1.39
+    },
+    "best_corridor": {
+      "order_country": "Netherlands",
+      "country_iso3": "NLD",
+      "late_pct": 33.12,
+      "avg_delay_days": 0.59
+    }
+  }
+}

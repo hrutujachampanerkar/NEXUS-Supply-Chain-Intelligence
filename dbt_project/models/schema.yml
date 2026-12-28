@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Cleaned procurement order lines."
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: order_id
+        tests: [not_null]
+      - name: procurement_spend
+        tests: [not_null]
+
+  - name: stg_suppliers
+    description: "Derived fulfillment/supplier hub dimension."
+    columns:
+      - name: supplier_node_id
+        tests: [unique, not_null]
+
+  - name: stg_shipments
+    description: "Shipment SLA and delay performance staging view."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: is_late_delivery
+        tests:
+          - not_null
+          - accepted_values:
+              values: [0, 1]
+
+  - name: mart_supplier_scorecard
+    description: "Executive supplier scorecard mart."
+    columns:
+      - name: supplier_node_id
+        tests:
+          - unique
+          - not_null
+          - relationships:
+              to: ref('stg_suppliers')
+              field: supplier_node_id

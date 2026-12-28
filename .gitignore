@@ -1,0 +1,46 @@
+# Environment & Secrets
+.env
+*.env.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# Large Raw Datasets & Local DBs (keep README/sample tracked)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.parquet
+data/processed/*.db
+data/processed/*.duckdb
+data/processed/*.parquet
+
+# ML Artifacts
+models/*.pkl
+models/*.joblib
+models/*.json
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

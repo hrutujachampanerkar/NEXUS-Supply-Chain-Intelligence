@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: nexus_raw
+    description: "Cleaned & raw NEXUS supply chain datasets staged in PostgreSQL/Snowflake."
+    tables:
+      - name: orders_clean
+      - name: supplier_scorecard
+      - name: inventory_snapshot
+      - name: worldbank_lpi

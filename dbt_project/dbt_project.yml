@@ -1,0 +1,21 @@
+name: nexus_supply_chain
+version: '1.0.0'
+config-version: 2
+
+profile: 'nexus_profile'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  nexus_supply_chain:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

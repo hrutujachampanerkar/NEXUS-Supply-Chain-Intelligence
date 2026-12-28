@@ -1,0 +1,32 @@
+[
+  {
+    "id": "REC-01",
+    "category": "Shipping Mode Optimization",
+    "priority": "HIGH",
+    "title": "Re-evaluate First Class SLA & Route Mix",
+    "finding": "First Class shows a 83.0% late rate (628 orders), 41.4 pp worse than Standard Class (41.6%).",
+    "action": "Shift non-urgent lanes from First Class to Standard Class or renegotiate carrier SLAs.",
+    "estimated_savings_usd": 19045.13,
+    "assumption_note": "Conservative 3.5% expedite/penalty savings estimate on affected lane spend (DERIVED_ANALYTICAL)."
+  },
+  {
+    "id": "REC-02",
+    "category": "Category Cost Variance",
+    "priority": "MEDIUM",
+    "title": "Standardize Unit Pricing in Indoor/Outdoor Games",
+    "finding": "Indoor/Outdoor Games exhibits the highest unit-price coefficient of variation (55.7%) across $157,747 spend.",
+    "action": "Consolidate SKU sourcing under tiered volume contracts to reduce unit-price dispersion.",
+    "estimated_savings_usd": 3943.67,
+    "assumption_note": "Conservative 2.5% contract consolidation savings estimate on category spend."
+  },
+  {
+    "id": "REC-03",
+    "category": "Supplier Risk Mitigation",
+    "priority": "HIGH",
+    "title": "Dual-Source High-Risk Spend (13 Nodes)",
+    "finding": "13 supplier nodes representing $998,239 are rated High risk or Needs monitoring. Largest exposure: Golf \u2013 LATAM Hub (score 55.4, $133,650).",
+    "action": "Qualify backup fulfillment nodes in higher-LPI corridors and set quarterly SLA scorecards.",
+    "estimated_savings_usd": 14973.59,
+    "assumption_note": "Estimated 1.5% disruption/late-penalty avoidance across exposed spend."
+  }
+]
